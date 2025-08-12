@@ -1,0 +1,43 @@
+body{
+    background-color: red;
+}
+
+
+.serviceb{
+   
+    flex-direction: column;
+}
+#client{
+    overflow: hidden;
+}
+
+#nav{
+    flex-direction: column;
+}
+#nav ul li a {
+    
+    font-size:1rem;
+    padding: 0px 10px;
+    padding-bottom: 4px;
+    
+
+}
+#client{
+    height: 510px;
+}
+.bc{
+   
+    flex-wrap: wrap;
+}
+.bc img{
+    height: auto;
+}
+.h{
+    font-size: 32px;
+}
+.p{
+    font-size:0.85rem;
+}
+.contactb form{
+width: 80%;
+}
